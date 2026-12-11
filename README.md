@@ -14,6 +14,7 @@ Willkommen im Repository für das Webseiten-Projekt von **RENASS** – Ihrem Mei
 
 ## 💻 Lokale Ausführung des Projekts
 
+
 Da das Projekt ausschließlich auf **HTML** basiert, können Sie die Webseite ganz einfach lokal auf Ihrem Computer starten:
 
 1. **Projekt herunterladen:** Laden Sie die Dateien als `ZIP`-Archiv herunter und entpacken Sie diese, oder klonen Sie das Repository über das Terminal:
@@ -40,6 +41,7 @@ Für Anfragen und weitere Informationen stehen wir Ihnen gerne zur Verfügung:
 # 🏗️ RENASS - Webentwicklung & Trockenbau / Web Development & Drywall
 
 ## 🇩🇪 Deutsch
+
 Moin! Ich bin ein **Webentwicklungs-Einsteiger** und gleichzeitig unentwegt als **professioneller Trockenbauer** tätig.
 
 Hier auf GitHub lerne ich das Programmieren und verwalte meine Projekte. Mein Ziel ist es, meine handwerkliche Erfahrung im Trockenbau mit moderner Webtechnologie zu verbinden, um innovative Lösungen für die Baubranche zu entwickeln. Ich bin offen für den Austausch mit anderen Entwicklern, potenziellen Partnern oder Unternehmen!
@@ -47,6 +49,7 @@ Hier auf GitHub lerne ich das Programmieren und verwalte meine Projekte. Mein Zi
 ---
 
 ## 🇬🇧 English
+
 Hello! I am a **web development beginner** and a **professional drywaller**.
 Here on GitHub, I am learning to code and managing my personal projects. My goal is to combine my hands-on experience in drywalling with modern web technologies to create innovative solutions for the construction industry. I am open to networking with other developers, potential co-founders, or companies!
 
