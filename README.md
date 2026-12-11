@@ -34,7 +34,8 @@ Für Anfragen und weitere Informationen stehen wir Ihnen gerne zur Verfügung:
 
 ---
 
-## 📄 Lizenz
+## 📄 Lizenz (License)
+Dieses Projekt steht unter der **GPL-2.0 License** Lizenz (License) file für details
 
 ---
 
