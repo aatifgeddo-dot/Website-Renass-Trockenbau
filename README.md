@@ -64,10 +64,6 @@ Dies ist ein privates Lern-Repository. Die Datenverarbeitung (z.B. Server-Logfil
 *This is a private learning repository. Data processing (e.g. server log files) is carried out automatically by the host of this platform (**GitHub Inc.**). I do not store or collect any personal data 
 from visitors to this wiki.*
 
-## Lizenz (License)
-
-Dieses Projekt steht unter der **GPL-2.0 License** Lizenz [License](License) file fr Details
-
 ## Technischer Hinweis (Entwicklung)
 
 * Hauptdatei: index.html 
