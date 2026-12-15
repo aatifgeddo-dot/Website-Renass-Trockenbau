@@ -64,6 +64,7 @@
 <footer class="footer"><div class="footer-inner"><div><img src="images/banner.jpg" style="height: 45px;"/> <b>RENASS TROCKENBAU</b><br><span>Decken · Wände · Maler · Hannover</span></div><div><a href="#leistungen">Leistungen</a> · <a href="#rechner">Rechner</a> · <a href="#kontakt">Kontakt</a></div></div><div class="footer-inner smallprint"><span>© <span id="year"></span> RENASS TROCKENBAU</span><span>Bitte Impressum und Datenschutzerklärung vor Veröffentlichung ergänzen.</span></div></footer>
 <div id="toast" class="toast hidden" role="status"></div>
 <script>
+  
 const $ = id => document.getElementById(id);
 const euro = n => new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}).format(Number.isFinite(n)?n:0);
 const num = id => Math.max(0, Number($(id).value)||0);
@@ -85,4 +86,5 @@ $('prepareRequest').addEventListener('click',()=>{const name=$('requestName').va
 area();cost();
 </script>
 </body>
+  
 </html>
