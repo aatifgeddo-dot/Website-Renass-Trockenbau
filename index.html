@@ -87,6 +87,14 @@ $('printInvoice').addEventListener('click',()=>window.print());
 $('prepareRequest').addEventListener('click',()=>{const name=$('requestName').value.trim(),contact=$('requestPhone').value.trim(),details=$('requestText').value.trim();if(!details){toast('Bitte beschreiben Sie kurz Ihr Projekt.');return}const msg=`Projektanfrage – RENASS TROCKENBAU%0AName: ${encodeURIComponent(name||'Nicht angegeben')}%0AKontakt: ${encodeURIComponent(contact||'Nicht angegeben')}%0AProjekt: ${encodeURIComponent(details)}`;window.open('https://wa.me/4917630699702?text='+msg,'_blank','noopener')});
 area();cost();
 </script>
+  <body>
+
+  <div id="renass-stats-container"></div>
+
+  <script src="script.js"></script>
+</body>
+
+
 </body>
   
 </html>
