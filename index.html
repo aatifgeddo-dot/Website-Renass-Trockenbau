@@ -86,6 +86,20 @@ $('makeInvoice').addEventListener('click',()=>{const name=$('companyName').value
 $('printInvoice').addEventListener('click',()=>window.print());
 $('prepareRequest').addEventListener('click',()=>{const name=$('requestName').value.trim(),contact=$('requestPhone').value.trim(),details=$('requestText').value.trim();if(!details){toast('Bitte beschreiben Sie kurz Ihr Projekt.');return}const msg=`Projektanfrage – RENASS TROCKENBAU%0AName: ${encodeURIComponent(name||'Nicht angegeben')}%0AKontakt: ${encodeURIComponent(contact||'Nicht angegeben')}%0AProjekt: ${encodeURIComponent(details)}`;window.open('https://wa.me/4917630699702?text='+msg,'_blank','noopener')});
 area();cost();
+
+<section id="project-statistics">
+    <h2>Renass Trockenbau Overview</h2>
+    <div id="stats-container"></div>
+</section>
+
+<section id="project-list">
+    <h2>Recent Projects</h2>
+    <div id="projects-grid"></div>
+</section>
+
+<script src="script.js"></script>
+
+
 </script>
   <body>
 
