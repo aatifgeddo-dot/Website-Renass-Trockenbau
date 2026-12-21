@@ -1,3 +1,4 @@
+<img width="1536" height="1024" alt="RENASS_TROCKENBAU-3" src="https://github.com/user-attachments/assets/e067915d-7190-4104-8648-bbec0752ae46" />
 
 # 🏗️ RENASS - DECKEN WÄNDE MALER (Meisterbetrieb)
 
