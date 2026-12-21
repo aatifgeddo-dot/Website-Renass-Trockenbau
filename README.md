@@ -1,5 +1,3 @@
-<img width="1264" height="843" alt="RENASS TROCKENBAU BANNER" src="images/banner.jpg"/>
-
 
 # 🏗️ RENASS - DECKEN WÄNDE MALER (Meisterbetrieb)
 
