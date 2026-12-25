@@ -458,7 +458,48 @@ footer {
 </footer>
 
 
-<script src="main.js"></script>
+<script src="main.js">
+   "use strict";
+
+// تحديث سنة حقوق الموقع
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+// تأثير ظهور العناصر عند التمرير
+const cards = document.querySelectorAll(
+    ".card, .project"
+);
+
+const observer = new IntersectionObserver(
+    (entries) => {
+
+        entries.forEach((entry) => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("visible");
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    },
+    {
+        threshold: 0.15
+    }
+);
+
+cards.forEach((card) => {
+
+    card.classList.add("animate");
+
+    observer.observe(card);
+
+});
+
+</script>
 
 </body>
 </html>
