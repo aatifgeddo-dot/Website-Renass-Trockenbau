@@ -1,1 +1,274 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RENASS TROCKENBAU</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #17243a;
+}
+
+header {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #0755b5;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #0755b5;
+}
+
+.logo span {
+    color: #df101b;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 10px;
+    color: #073879;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 550px;
+    background: linear-gradient(90deg, #073879ee, #0755b5aa),
+    url("renass-banner.png") center/cover;
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #ff202a;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: #df101b;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.title {
+    text-align: center;
+    font-size: 35px;
+    color: #0755b5;
+    margin-bottom: 40px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    border-bottom: 4px solid #0755b5;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.card h3 {
+    color: #df101b;
+    margin-bottom: 15px;
+}
+
+.about {
+    background: white;
+    text-align: center;
+}
+
+.contact {
+    background: #073879;
+    color: white;
+    text-align: center;
+}
+
+.contact h2 {
+    margin-bottom: 25px;
+}
+
+.contact p {
+    margin: 12px;
+    font-size: 18px;
+}
+
+.contact a {
+    color: white;
+}
+
+footer {
+    background: #061b38;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        RENASS <span>TROCKENBAU</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Leistungen</a>
+        <a href="#about">Über uns</a>
+        <a href="#contact">Kontakt</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h1>RENASS<br><span>TROCKENBAU</span></h1>
+
+        <p>
+        Meisterbetrieb für Decken · Wände · Maler
+        </p>
+
+        <a href="#contact" class="button">
+        Kontakt aufnehmen
+        </a>
+    </div>
+</section>
+
+<section id="services">
+
+<h2 class="title">Unsere Leistungen</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Trockenbau</h3>
+<p>Professionelle Trockenbauarbeiten und Gipskartonmontage.</p>
+</div>
+
+<div class="card">
+<h3>Abgehängte Decken</h3>
+<p>Montage und Demontage alter und neuer Decken.</p>
+</div>
+
+<div class="card">
+<h3>Wände und Trennwände</h3>
+<p>Neue Wände und individuelle Raumaufteilung.</p>
+</div>
+
+<div class="card">
+<h3>Spachtelarbeiten</h3>
+<p>Vorbereitung und Glättung von Wand- und Deckenflächen.</p>
+</div>
+
+<div class="card">
+<h3>Malerarbeiten</h3>
+<p>Professionelle Malerarbeiten und Innenanstriche.</p>
+</div>
+
+<div class="card">
+<h3>Renovierung</h3>
+<p>Demontage und Montage von Decken und Wänden.</p>
+</div>
+
+</div>
+</section>
+
+<section class="about" id="about">
+
+<h2 class="title">Über RENASS</h2>
+
+<p>
+RENASS TROCKENBAU ist Ihr Ansprechpartner
+für Trockenbau, Decken, Wände und Malerarbeiten
+in Hannover und Umgebung.
+</p>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Kontaktieren Sie uns</h2>
+
+<p>RENASS TROCKENBAU</p>
+
+<p>Adresse: Kiefernpfad 9, 30657 Hannover</p>
+
+<p>Telefon:
+<a href="tel:+4917630699702">0176 30699702</a>
+</p>
+
+<p>E-Mail:
+<a href="mailto:aatifgeddo@gmail.com">
+aatifgeddo@gmail.com
+</a>
+</p>
+
+<a href="mailto:aatifgeddo@gmail.com" class="button">
+E-Mail senden
+</a>
+
+</section>
+
+<footer>
+© 2026 RENASS TROCKENBAU
+</footer>
+
+</body>
+</html>
 
